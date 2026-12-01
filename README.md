@@ -174,15 +174,7 @@ The project reflects my interest in understanding how legislative developments i
 
 ---
 
-### 🌐 5. Global Trade Dynamics
 
-**Domain:** International Economics | Web Development
-
-A website exploring global trade relationships and international economic developments.
-
-The project brings together economic concepts and interactive presentation to make global trade patterns more accessible and understandable.
-
----
 
 ## 🔬 Academic and Research Interests
 
